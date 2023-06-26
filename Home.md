@@ -1,1 +1,1 @@
-Welcome to the index.links wiki!
+A replacement for linktree
